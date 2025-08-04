@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=HealthBar
+comment1.params=max
+comment1.target=HealthBar(int)
+comment2.params=amount
+comment2.target=void\ loseHealth(int)
+comment3.params=
+comment3.target=int\ getHealth()
+comment4.params=
+comment4.target=void\ updateBar()
+numComments=5
